@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use AEDDA in your research, please cite this repository. The final journal citation will be added after publication."
+title: "AEDDA: Attention-Enhanced Dual-Direction Domain Adaptation"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Xingrui
+  - family-names: Gao
+    given-names: Zhi
+  - family-names: Chen
+    given-names: Boan
+  - family-names: Ao
+    given-names: Wei
+  - family-names: Ye
+    given-names: Yu
+  - family-names: Hu
+    given-names: Yixuan
+  - family-names: Xu
+    given-names: Qile
+  - family-names: Xiao
+    given-names: Rui
+repository-code: "https://github.com/luxury-ray/AEDDA"
+url: "https://github.com/luxury-ray/AEDDA"
+keywords:
+  - remote sensing
+  - domain adaptation
+  - disaster classification
+  - few-shot learning
+  - prototype alignment
